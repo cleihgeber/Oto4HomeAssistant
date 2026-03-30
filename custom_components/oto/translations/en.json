@@ -1,0 +1,86 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to OtO Lawn",
+        "description": "Enter your OtO Lawn account credentials.",
+        "data": {
+          "email": "Email address",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate OtO Lawn",
+        "description": "Your OtO credentials are no longer valid. Please re-enter them to restore the integration.",
+        "data": {
+          "email": "Email address",
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to connect to the OtO service. Check your internet connection.",
+      "invalid_auth": "Invalid email or password. Please check your OtO account credentials.",
+      "unknown": "An unexpected error occurred. Please try again."
+    },
+    "abort": {
+      "already_configured": "This OtO account is already configured.",
+      "reauth_successful": "Re-authentication was successful."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "OtO Options",
+        "data": {
+          "scan_interval": "Update interval (seconds)",
+          "default_watering_duration": "Default watering duration (seconds)"
+        }
+      }
+    }
+  },
+  "services": {
+    "start_zone": {
+      "name": "Start Zone",
+      "description": "Start watering a specific OtO zone.",
+      "fields": {
+        "device_serial": {
+          "name": "Device serial",
+          "description": "Serial number of the OtO device."
+        },
+        "zone_id": {
+          "name": "Zone ID",
+          "description": "ID of the zone to start."
+        },
+        "duration": {
+          "name": "Duration",
+          "description": "Watering duration in seconds (1–7200)."
+        }
+      }
+    },
+    "stop_zone": {
+      "name": "Stop Zone",
+      "description": "Stop watering a specific OtO zone.",
+      "fields": {
+        "device_serial": {
+          "name": "Device serial",
+          "description": "Serial number of the OtO device."
+        },
+        "zone_id": {
+          "name": "Zone ID",
+          "description": "ID of the zone to stop."
+        }
+      }
+    },
+    "stop_all": {
+      "name": "Stop All",
+      "description": "Stop all active watering on an OtO device.",
+      "fields": {
+        "device_serial": {
+          "name": "Device serial",
+          "description": "Serial number of the OtO device."
+        }
+      }
+    }
+  }
+}

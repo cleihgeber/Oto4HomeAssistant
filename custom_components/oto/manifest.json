@@ -1,0 +1,13 @@
+{
+  "domain": "oto",
+  "name": "OtO Sprinkler",
+  "version": "0.1.0",
+  "codeowners": ["@cleihgeber"],
+  "config_flow": true,
+  "documentation": "https://github.com/cleihgeber/oto4homeassistant",
+  "issue_tracker": "https://github.com/cleihgeber/oto4homeassistant/issues",
+  "iot_class": "cloud_polling",
+  "requirements": ["aiohttp>=3.9.0"],
+  "dependencies": [],
+  "quality_scale": "silver"
+}
